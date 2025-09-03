@@ -73,3 +73,6 @@ yarn build
 ```bash Terminal
 yarn dev
 ```
+
+  <sub>by <a href="https://github.com/tberoiz">Telmo Beroiz</a></sub>
+
